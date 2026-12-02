@@ -77,7 +77,7 @@ Jeu de plateforme 2D développé avec **Unity 6**. Dexter doit réparer un labor
 
 1. Clone le dépôt :
    ```bash
-   git clone https://github.com/TON-PSEUDO/zed-lab.git
+   git clone https://github.com/HamdaAzib/ZED_LAB
    ```
 2. Dans **Unity Hub**, clique sur **Add → Add project from disk** et choisis le dossier cloné.
 3. Ouvre le projet avec la version d'Unity indiquée (la première ouverture est longue : Unity recrée le dossier `Library`).
