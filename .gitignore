@@ -1,0 +1,38 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+
+# Les .meta doivent etre gardes
+!/[Aa]ssets/**/*.meta
+
+# Fichiers generes par les editeurs
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity Version Control
+.plastic/
+
+# Divers
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
